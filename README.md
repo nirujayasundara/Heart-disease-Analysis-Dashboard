@@ -11,6 +11,11 @@ The Purpose of this  to create Step by Step Dynamic Heart Disease Analysis Dashb
  Ribbon Chart : Visualize the impact of smoking, high blood pressere, diabetes and anaemia across different age groups. Ribbon sizes represent how these factors contribute to health risks at different ages.
  Slicer allows us to filter the data based on Sex.
 
+
+
+ <img width="1169" height="686" alt="Screenshot 2026-04-21 130933" src="https://github.com/user-attachments/assets/c844392d-691c-496a-877f-5a72aacdbcfe" />
+
+
  What’s Covered?
  Data ingestion
  Summarize KPI’s Metrics
